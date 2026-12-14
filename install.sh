@@ -6,3 +6,8 @@ conda activate mcfDNA_profiler_v0.1
 # Optional SLURM executor:
 # conda install -c conda-forge -c bioconda snakemake-executor-plugin-slurm
 
+conda install --override-channels -c conda-forge -c bioconda \
+    --strict-channel-priority bowtie2
+
+conda install -c conda-forge graphviz
+

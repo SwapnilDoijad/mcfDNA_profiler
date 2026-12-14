@@ -4,3 +4,6 @@ fastq_dir: ../data/fastq
 output_dir: ../results/0801_mcfDNA_analysis_by_profiler
 kraken2_db: /veodata/03/databases/kraken2/v20250204_core_nt
 kraken2_mem_mb: 256000
+gtdbtk_db: /veodata/03/databases/gtdbtk/release226
+pathogen_db: /veodata/03/databases/gtdbtk/release226/mcfDNA_databases/pathogen_database/minimap2.single.mmi
+pathogen_bowtie2_index: /veodata/03/databases/gtdbtk/release226/mcfDNA_databases/pathogen_database/combined.fasta.bt2idx
